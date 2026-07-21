@@ -1,8 +1,14 @@
 # Frontend Development Guide
 
-My personal frontend development guide (HTML, CSS, Javascript), including React.
+My personal frontend development guide.
 
-Most of the content is based on the Udemy course [The Complete Full-Stack Web Development Bootcamp](https://www.udemy.com/course/the-complete-web-development-bootcamp/).
+Courses:
+
+- [The Complete Full-Stack Web Development Bootcamp](https://www.udemy.com/course/the-complete-web-development-bootcamp/).
+
+Other material:
+
+- [HTML, CSS, Bootstrap, JS Guide](https://github.com/mxagar/jekyll_web_guide/blob/main/html_css_bootstrap_js_guide.md)
 
 Extra courses:
 

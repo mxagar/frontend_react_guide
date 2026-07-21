@@ -7,6 +7,7 @@ Courses:
 - [Udemy: The Complete Full-Stack Web Development Bootcamp](https://www.udemy.com/course/the-complete-web-development-bootcamp/).
 - [Coursera: Designing User Interfaces and Experiences (UI/UX)](https://www.coursera.org/learn/designing-user-interfaces-and-experiences-uiux)
 - [Coursera: Introduction to HTML, CSS, and Javascript](https://www.coursera.org/learn/introduction-html-css-javascript)
+- [Coursera: JavaScript Programming Essentials](https://www.coursera.org/learn/javascript-programming-essentials)
 - [Coursera: Developing Websites and Front-Ends with Bootstrap](https://www.coursera.org/learn/developing-websites-and-front-ends-with-bootstrap)
 - [Coursera: Developing Front-End Apps with React](https://www.coursera.org/learn/developing-frontend-apps-with-react)
 
